@@ -5,7 +5,7 @@ import Footer from '@/app/components/Footer';
 export default function Home() {
   return (
     <main className="bg-gray-950 min-h-screen py-8">  
-      <div>
+      <div className='max-w-2xl mx-auto space-y-8 px-2'>
         <Navheader />
         <Camera />
         <Footer />
